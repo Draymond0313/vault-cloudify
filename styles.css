@@ -1,0 +1,70 @@
+.vault-cloudify-modal {
+  width: min(680px, 92vw);
+}
+
+.vault-cloudify-status {
+  margin: 10px 0 4px;
+  font-weight: 600;
+}
+
+.vault-cloudify-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.vault-cloudify-progress {
+  flex: 1;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.vault-cloudify-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 9px;
+  background: var(--interactive-accent);
+  transition: width 140ms ease;
+}
+
+.vault-cloudify-percent {
+  min-width: 4.5em;
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.vault-cloudify-detail {
+  margin: 6px 0;
+  color: var(--text-muted);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.vault-cloudify-errors {
+  margin: 10px 0;
+  padding: 8px 10px;
+  max-height: 180px;
+  overflow: auto;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  color: var(--text-error);
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.vault-cloudify-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.vault-cloudify-modal.mod-running .modal-close-button {
+  display: none;
+}

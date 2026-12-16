@@ -1,0 +1,26 @@
+{
+  "name": "vault-cloudify",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Obsidian plugin: upload referenced local images through PicGo-Core, replace links, and remove local originals after success.",
+  "license": "MIT",
+  "author": "Draymond0313",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Draymond0313/vault-cloudify.git"
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs watch",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.8.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
